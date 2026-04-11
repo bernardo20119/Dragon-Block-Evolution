@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[46,)"
+license="MIT"
+issueTrackerURL="https://github.com/bernardo20119/Dragon-Block-Evolution/issues"
+
+[[mods]]
+modId="DBE"
+version="1.0.0"
+displayName="Dragon Block Evolution"
+description="Um mod de Dragon Ball com itens, estruturas e modelos inspirados na saga."
+
+[[mods.entrypoints]]
+type="main"
+key="dragonblockevolution"
+value="com.bernardo.dbe.DragonBlockEvolution"
+
+[[mods.entrypoints]]
+type="client"
+key="dragonblockevolution"
+value="com.bernardo.dbe.DragonBlockEvolutionClient"
